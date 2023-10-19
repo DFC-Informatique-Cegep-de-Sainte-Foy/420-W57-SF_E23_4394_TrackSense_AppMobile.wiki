@@ -31,4 +31,12 @@ En appuyant sur un trajet depuis la page d'accueil on navigue vers la page **Sta
 ## Paramètres
 La page **Paramètres** permet de configurer l'appareil TrackSense et l'application mobile
 
-![Screenshot_20230930-181129](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/9b76068a-a0bb-4f3b-a8d7-8c8d94e9931e)
+![settings](images\settings.jpg)
+
+### Modifier le lien de l'API
+
+Dans la page paramètre l'option "Modifier URL d'API" vous permet d'ajouter l'URL de votre API. Si vous hébergez l'API en local seulement, vous devrez renseigner votre adresse IP sous le format suivant : `http://[votre adresse IP]/api/`
+
+Vous pourrez ensuite créer un compte grâce à l'option "Créer un compte".
+
+![demo modification URL](images\changeAPIURLDemo.gif)
