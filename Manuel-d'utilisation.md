@@ -41,7 +41,7 @@ L'option "Modifier URL d'API" vous permet d'ajouter l'URL de votre API.
 
 Vous pourrez ensuite créer un compte grâce à l'option "Créer un compte".
 
-![demo modification URL](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/9832936c-c61c-4bbf-947d-1db10fc16d19)
+![changeAPIURLDemo2](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/51b4ff8f-0d73-42bc-b6bc-c95ee477e59a)
 
 ### Créer un compte
 
