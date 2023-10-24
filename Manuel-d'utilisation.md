@@ -42,3 +42,15 @@ L'option "Modifier URL d'API" vous permet d'ajouter l'URL de votre API.
 Vous pourrez ensuite créer un compte grâce à l'option "Créer un compte".
 
 ![demo modification URL](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/9832936c-c61c-4bbf-947d-1db10fc16d19)
+
+### Créer un compte
+
+L'application TrackSense ne permet pas encore la création de compte utilisateur complet. Vous pouvez toutefois créer un compte dans l'API en renseignant simplement un nom d'utilisateur. Vous pourrez ainsi ajouter des trajets sous différents nom d'utilisateurs.
+
+### Changer de compte
+
+Les fonctionnalités de connexion et de déconnexion n'ont pas encore été ajoutées à l'application. Vous pouvez toutefois changer de compte à partir de l'option **Changer de compte** de la page de paramètres.
+
+### Modifier l'orientation de l'écran du TrackSense
+
+Vous pouvez modifier l'orientation de l'écran de votre appareil TrackSense à partir de la page de paramètres. Pour que les options s'affichent, vous devez d'abord [connecter l'appareil TrackSense](#page-de-connexion-bluetooth) à partir de l'application mobile.
