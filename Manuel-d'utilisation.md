@@ -35,7 +35,9 @@ La page **Paramètres** permet de configurer l'appareil TrackSense et l'applicat
 
 ### Modifier le lien de l'API
 
-L'option "Modifier URL d'API" vous permet d'ajouter l'URL de votre API. Si vous hébergez l'API en local seulement, vous devrez renseigner votre adresse IP sous le format suivant : `http://[votre adresse IP]/api/`
+L'option "Modifier URL d'API" vous permet d'ajouter l'URL de votre API. 
+> Si vous hébergez l'API en ligne, vous devrez renseigner votre url sous le format suivant : `https://[votre url]/api/`
+> Si vous hébergez l'API en local seulement, vous devrez renseigner votre adresse IP sous le format suivant : `http://[votre adresse IP]/api/`
 
 Vous pourrez ensuite créer un compte grâce à l'option "Créer un compte".
 
