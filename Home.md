@@ -11,7 +11,7 @@ Sur cette page, vous trouverez la procédure pour installer l'application mobile
 
 L'application mobile n'a pas encore été publiée sur le Google Play Store et sur l'app Store. Les liens seront disponibles ici quand elle sera disponible sur ces plateformes.
 
-Pour installer l'application mobile, vous pouvez scanner ce QR code à partir de votre téléphone ou cliquer sur ce lien à partir de votre téléphone : [https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/releases/tag/v1.1](url):
+Pour installer l'application mobile, vous pouvez scanner ce QR code à partir de votre téléphone ou cliquer sur ce lien à partir de votre téléphone : [https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/releases/download/v1.1/com.companyname.tracksense.apk](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/releases/download/v1.1/com.companyname.tracksense.apk):
 
 ![TrackSenseAPK_QRcode](./images/TrackSenseAPK_QRcodev1-1.png)
 
