@@ -17,26 +17,26 @@ Pour installer l'application mobile, vous pouvez scanner ce QR code à partir de
 
 Après avoir scanné le QR code, votre navigateur vous proposera de télécharger le fichier apk de l'application TrackSense. Cliquez sur "Télécharger" :
 
-![avertissement](./images/avertissement.jpg)
+![avertissement](../../images/avertissement.jpg)
 
 Votre navigateur internet pourrait vous indiquer que vos paramètres ne vous permettent pas d'installer des application provenant d'une source inconnue. Vous devrez modifier les paramètres de votre téléphone pour autoriser cela.
 
-![blocageNavigateur](./images/blocageNavigateur.jpg)
+![blocageNavigateur](../../images/blocageNavigateur.jpg)
 
 Vous trouverez plus de détails sur ces paramètres ici : https://developer.android.com/studio/publish?hl=fr#publishing-unknown
 
 Une fois que vous avez autorisé l'installation d'applications inconnues, sélectionnez le fichier que vous venez de télécharger pour lancer l'installation de l'application.
 
-![fichierTelecharge](./images/fichierTelecharge.jpg)
+![fichierTelecharge](../../images/fichierTelecharge.jpg)
 
 
 cliquez sur "Installer" puis patientez :
 
-![installation](./images/installation.jpg)
+![installation](../../images/installation.jpg)
 
 L'application Google Play Protect pourrait bloquer l'installation. Dans ce cas, cliquer sur "Plus de détails", puis sur "Installer quand même".
 
-![blocageGoogleDetails](./images/blocageGoogleDetails.jpg)
+![blocageGoogleDetails](../../images/blocageGoogleDetails.jpg)
 
 Une fois ces étapes terminée, l'application sera installée et vous pourrez la lancer.
 
