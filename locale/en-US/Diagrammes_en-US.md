@@ -1,2 +1,2 @@
 # Class Diagram
-![class diagram](../../images/diagrammeDeClasses.png)
+![class diagram](./images/diagrammeDeClasses.png)
