@@ -47,10 +47,18 @@ Vous pourrez ensuite créer un compte grâce à l'option "Créer un compte".
 
 L'application TrackSense ne permet pas encore la création de compte utilisateur complet. Vous pouvez toutefois créer un compte dans l'API en renseignant simplement un nom d'utilisateur. Vous pourrez ainsi ajouter des trajets sous différents nom d'utilisateurs.
 
+![image](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/1ddacbe0-2927-470c-87ce-20726c009e3f)
+
 ### Changer de compte
 
 Les fonctionnalités de connexion et de déconnexion n'ont pas encore été ajoutées à l'application. Vous pouvez toutefois changer de compte à partir de l'option **Changer de compte** de la page de paramètres.
 
+![image](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/7778de94-e8ae-4515-9917-e6c5e426bfba)
+
 ### Modifier l'orientation de l'écran du TrackSense
 
 Vous pouvez modifier l'orientation de l'écran de votre appareil TrackSense à partir de la page de paramètres. Pour que les options s'affichent, vous devez d'abord [connecter l'appareil TrackSense](#page-de-connexion-bluetooth) à partir de l'application mobile.
+
+![image](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/bcf6d934-230e-4736-941e-beee710c12d8)
+
+
