@@ -40,4 +40,4 @@ L'application Google Play Protect pourrait bloquer l'installation. Dans ce cas, 
 
 Une fois ces étapes terminée, l'application sera installée et vous pourrez la lancer.
 
-Vous pouvez maintenant configurer votre application [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Manuel-d'utilisation#param%C3%A8tres).
+Vous pouvez maintenant configurer votre application [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual#param%C3%A8tres).
