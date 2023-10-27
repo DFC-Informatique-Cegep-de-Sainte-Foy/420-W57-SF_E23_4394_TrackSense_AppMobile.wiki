@@ -58,3 +58,7 @@ The login and logout features have not yet been added to the application. Howeve
 You can change the orientation of your TrackSense device's screen from the settings page. To display the options, you must first [connect the TrackSense device](#bluetooth-connection-page) from the mobile application.
 
 ![Change Screen Orientation](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/bcf6d934-230e-4736-941e-beee710c12d8)
+
+***
+
+You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#5-user-manual).

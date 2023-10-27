@@ -61,4 +61,6 @@ Vous pouvez modifier l'orientation de l'écran de votre appareil TrackSense à p
 
 ![image](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/assets/97980855/bcf6d934-230e-4736-941e-beee710c12d8)
 
+***
 
+Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki#5-manuel-dutilisation).
